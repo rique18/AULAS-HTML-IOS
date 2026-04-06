@@ -1,0 +1,35 @@
+header{
+    background-color:darkslategrey;
+    margin:10px;
+    border-radius: 5px;
+}
+
+nav{
+    text-align: center;
+    font-size: large;
+}
+
+h1{
+    color: #ffffff;
+    text-align: center;
+}
+
+ol{
+    color: #ffffff;
+}
+
+ul{
+    color: #ffffff;
+}
+
+h2{
+    color: #ffffff;
+}
+
+body{
+    background-color: #121212;
+}
+
+footer{
+    color: #ffffff;
+}

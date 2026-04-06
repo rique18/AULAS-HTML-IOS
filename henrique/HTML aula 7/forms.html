@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form action="#">
+        <fieldset>
+        
+           <label for="nome_usuario">nome</label>
+           <input type="text" name="nome" id="nome_usuario">
+           <br><br>
+           <label for="email_usuario">email</label>
+           <input type="email" name="email" id="email_usuario">
+           <br><br>
+           <label for="idade_usuario">idade</label>
+           <input type="number" name="idade" id="idade_usuario">
+           <label for="cep_usuario">CEP</label>
+           <input type="number" name="cep" id="cep_usuario">
+           <br><br>
+        <fieldset>
+    
+        <p>localidade</p>
+
+        <input type="radio" name="região" id="região1">
+        <label for="região1">Viamão</label>
+        <br><br>
+        <input type="radio" name="região" id="região2">
+        <label for="região2">Canoas</label>
+        <br><br>
+        <input type="radio" name="região" id="região3">
+        <label for="região3">Alvorada</label>
+        <br><br>
+        <input type="radio" name="região" id="região4">
+        <label for="região4">Gravatai</label>
+
+        <p>Unidades do IOS</p>
+
+        <input type="checkbox" name="Centro" id="Centro">
+        <label for="Centro">Passo D`areia</label>
+        <br><br>
+        <input type="checkbox" name="p_areia" id="p_areia">
+        <label for="p_areia">Centro</label>
+        <br><br>
+        <input type="checkbox" name="assis_b" id="assis_b">
+        <label for="assis_b">Assis Brasil</label>
+
+        <p>Cursos:</p>
+        
+        <select name="lista_cursos" id="curso">
+            <option value="opcao" disabled selected>Selecione uma opção</option>
+            <option value="dev_web">dev. web</option>
+            <option value="suporte">suporte t.i</option>
+            <option value="erp">adm erp</option>
+            <option value="pbi">power b.i   </option>
+        </select>
+        <br><br>
+
+        <label for="sugestão">Deixe um comentario</label>
+        <br><br>
+        <textarea name="comentario" id="sugestão" placeholder="deixe seu comentario" cols="30" rows="15" minlength="140" maxlength="300"></textarea>
+
+        <br><br>
+        <input type="submit" value="login">
+
+        </form>
+<!-- sf_2c2f90776a1a5d7ad0045cd8 -->
+</body>
+</html>
